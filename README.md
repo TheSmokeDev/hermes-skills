@@ -24,6 +24,11 @@ hermes skills install TheSmokeDev/hermes-skills/skills/image-prompt-factory
 Preview before installing with `hermes skills inspect <path>`. Every install is
 security-scanned locally by Hermes.
 
+> **Note on `image-prompt-factory`:** the local scanner returns a `caution`
+> verdict on two benign lines — an `os.environ.get()` cache-directory lookup
+> and a CJK-detection regex (`re.compile("[　-鿿…]")`). Neither
+> exfiltrates or obfuscates anything; install it with `--force`.
+
 ## Skills
 
 | Skill | What it does |
