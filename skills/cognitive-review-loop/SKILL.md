@@ -110,7 +110,7 @@ Run the most specific verification first, then broaden only if the change
 justifies it. In this repository:
 
 ```bash
-scripts/run_tests.sh tests/tools/test_mcp_tool.py -q
+pytest tests/tools/test_mcp_tool.py -q
 ruff check tools/mcp_tool.py
 ```
 
@@ -139,7 +139,7 @@ The skill ships a standards test covering frontmatter shape, description
 budget, section order, and wrapper-only test invocations:
 
 ```bash
-scripts/run_tests.sh tests/skills/test_cognitive_review_loop_skill.py -q
+pytest tests/skills/test_cognitive_review_loop_skill.py -q
 ```
 
 A completed loop is verifiable when the output block's Verification line

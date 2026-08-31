@@ -174,7 +174,7 @@ text-free image with the `copy` object for later compositing.
 Skill standards and validator behavior are covered by the shipped test file:
 
 ```bash
-scripts/run_tests.sh tests/skills/test_image_prompt_factory_skill.py -q
+pytest tests/skills/test_image_prompt_factory_skill.py -q
 ```
 
 A live end-to-end check: `prime`, then run steps 1-5 with a toy brief and
