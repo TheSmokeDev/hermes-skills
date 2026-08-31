@@ -79,9 +79,9 @@ the focused tests pass" is an objective; "improve the PR" is not.
 
 Inspect the smallest set of sources that can prove the current state: the
 current branch and diff (`terminal`), the failing test or linked issue, the
-owning module and its nearby tests (`read_file`, `search_files`), and repo
-instructions such as `AGENTS.md` or `CONTRIBUTING.md`. Record facts separately
-from interpretations:
+owning module and its nearby tests (`read_file`, `search_files`), and any
+repo-level convention or contributor docs the project ships. Record facts
+separately from interpretations:
 
 ```text
 Fact: PR #123 changes one file and is labeled P2.
